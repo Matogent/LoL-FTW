@@ -1,5 +1,5 @@
 <?php
-// ============================================
+
 session_start();
 include 'db.php';
 
@@ -44,9 +44,7 @@ function friendshipStatus(PDO $pdo, int $myId, int $otherId): string {
 $LANES      = ['Top', 'Jungle', 'Mid', 'Bot', 'Support'];
 $LANE_ICONS = ['Top'=>'🔼','Jungle'=>'🌿','Mid'=>'⚡','Bot'=>'🎯','Support'=>'💙'];
 
-// ============================================================
-//  ACTIONS
-// ============================================================
+
 
 // INSCRIPTION
 if ($_SERVER['REQUEST_METHOD'] === 'POST' && ($_POST['action'] ?? '') === 'register') {
@@ -182,9 +180,7 @@ if (isset($_GET['delete_comment'])) {
     redirect("index.php?page=champion&id=$chid#comments");
 }
 
-// ============================================================
-//  ROUTING
-// ============================================================
+
 $page        = $_GET['page'] ?? 'accueil';
 $champion_id = isset($_GET['id']) ? (int)$_GET['id'] : 0;
 $profile_tab = $_GET['tab'] ?? 'comments';
