@@ -37,7 +37,7 @@ $missing_champs = [
 ];
 
 foreach ($missing_champs as $c) {
-    // On vérifie si le champion existe déjà pour éviter les doublons
+  
     $check = $pdo->prepare("SELECT id FROM champions WHERE name = ?");
     $check->execute([$c['name']]);
     
