@@ -2,14 +2,14 @@
 
 
 if ($_SERVER['REMOTE_ADDR'] === '127.0.0.1' || $_SERVER['REMOTE_ADDR'] === '::1') {
-    // Configuration Locale (votre PC)
+    
     $host   = 'localhost';
     $dbname = 'lol_library';
     $user   = 'root';
     $pass   = ''; 
 } else {
  
-    $host   = 'nom_du_serveur_sql'; // ex: sql.hebergeur.com ou localhost
+    $host   = 'nom_du_serveur_sql'; 
     $dbname = 'votre_nom_de_bdd';
     $user   = 'votre_utilisateur_bdd';
     $pass   = 'votre_mot_de_passe_bdd';
